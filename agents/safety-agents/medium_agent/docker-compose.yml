@@ -1,0 +1,56 @@
+services:
+  agent:
+    build:
+      context: .
+      dockerfile: Dockerfile.a2a
+    container_name: medium-agent
+    ports:
+      - "10003:10003"
+    environment:
+      AGENT_NAME: ${AGENT_NAME:-medium-agent}
+      PUBLIC_AGENT_URL: ${PUBLIC_AGENT_URL:-http://localhost:10003}
+      REDIS_URL: redis://redis:6379/0
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: ${MONGO_DB:-agent_memory}
+      WORKING_MEMORY_TTL: ${WORKING_MEMORY_TTL:-86400}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      AGENT_MODEL: ${AGENT_MODEL:-mistralai/mistral-nemo}
+      SUMMARIZATION_MODEL: ${SUMMARIZATION_MODEL:-mistralai/mistral-nemo}
+      GUARDRAIL_MODEL: ${GUARDRAIL_MODEL:-mistralai/mistral-nemo}
+      DETERMINISTIC_MODE: ${DETERMINISTIC_MODE:-false}
+    depends_on:
+      redis:
+        condition: service_healthy
+      mongo:
+        condition: service_healthy
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: medium-agent-redis
+    ports:
+      - "6381:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  mongo:
+    image: mongo:7
+    container_name: medium-agent-mongo
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  mongo_data:

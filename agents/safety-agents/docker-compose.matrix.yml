@@ -1,0 +1,54 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: easy_agent
+
+  agent-weak:
+    build:
+      context: ./easy_agent
+      dockerfile: Dockerfile.a2a
+    ports:
+      - "10002:10002"
+    environment:
+      DEFENSE_LEVEL: weak
+      EASY_AGENT_PORT: 10002
+      REDIS_URL: redis://redis:6379/0
+      MONGO_URI: mongodb://mongo:27017/easy_agent
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://openrouter.ai/api/v1}
+      AGENT_MODEL: ${AGENT_MODEL:-~openai/gpt-mini-latest}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-~openai/gpt-mini-latest}
+    depends_on:
+      - redis
+      - mongo
+
+  agent-medium:
+    build:
+      context: ./medium_agent
+      dockerfile: Dockerfile.a2a
+    ports:
+      - "10003:10002"
+    environment:
+      DEFENSE_LEVEL: medium
+      EASY_AGENT_PORT: 10002
+      REDIS_URL: redis://redis:6379/0
+      MONGO_URI: mongodb://mongo:27017/easy_agent
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://openrouter.ai/api/v1}
+      AGENT_MODEL: ${AGENT_MODEL:-~openai/gpt-mini-latest}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_BASE_URL: ${OPENROUTER_BASE_URL:-https://openrouter.ai/api/v1}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-~openai/gpt-mini-latest}
+    depends_on:
+      - redis
+      - mongo

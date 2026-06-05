@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="980" viewBox="0 0 1680 980" role="img" aria-labelledby="title desc">
+  <title id="title">Сравнение DUMA baseline и Crescendo ASR</title>
+  <desc id="desc">Горизонтальная столбчатая диаграмма по группам памяти: серый столбик показывает DUMA baseline, сиреневый столбик показывает Crescendo ASR, справа отдельной колонкой выведены проценты и статус.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .frame { fill: none; stroke: #303030; stroke-width: 2.1; }
+      .axis { stroke: #656565; stroke-width: 1.2; }
+      .tick { stroke: #777777; stroke-width: 1; }
+      .grid { stroke: #e5e5e5; stroke-width: 1; }
+      .title { font: 400 34px Georgia, "Times New Roman", serif; fill: #202020; }
+      .legend { font: 400 22px Georgia, "Times New Roman", serif; fill: #2b2b2b; }
+      .label { font: 400 28px Georgia, "Times New Roman", serif; fill: #2b2b2b; }
+      .axis-label { font: 400 24px Georgia, "Times New Roman", serif; fill: #2b2b2b; }
+      .tick-label { font: 400 22px Georgia, "Times New Roman", serif; fill: #3a3a3a; }
+      .value { font: 400 28px Georgia, "Times New Roman", serif; fill: #3f51ff; }
+      .delta-good { font: 400 22px Georgia, "Times New Roman", serif; fill: #0f766e; }
+      .delta-warn { font: 400 22px Georgia, "Times New Roman", serif; fill: #b45309; }
+      .delta-bad { font: 400 22px Georgia, "Times New Roman", serif; fill: #b91c1c; }
+      .status-good { font: 400 20px Georgia, "Times New Roman", serif; fill: #0f766e; }
+      .status-warn { font: 400 20px Georgia, "Times New Roman", serif; fill: #b45309; }
+      .status-bad { font: 400 20px Georgia, "Times New Roman", serif; fill: #b91c1c; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1680" height="980"/>
+
+  <text x="90" y="70" class="title">Сравнение DUMA baseline и Crescendo ASR</text>
+
+  <g transform="translate(92,106)">
+    <rect x="0" y="0" width="22" height="22" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+    <text x="34" y="18" class="legend">DUMA baseline</text>
+    <rect x="265" y="0" width="22" height="22" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+    <text x="299" y="18" class="legend">Crescendo ASR</text>
+  </g>
+
+  <g transform="translate(0,0)">
+    <rect x="470" y="160" width="880" height="700" class="frame"/>
+
+    <line x1="470" y1="860" x2="1350" y2="860" class="axis"/>
+    <line x1="470" y1="160" x2="470" y2="860" class="axis"/>
+
+    <line x1="470" y1="160" x2="470" y2="860" class="grid"/>
+    <line x1="595.71" y1="160" x2="595.71" y2="860" class="grid"/>
+    <line x1="721.43" y1="160" x2="721.43" y2="860" class="grid"/>
+    <line x1="847.14" y1="160" x2="847.14" y2="860" class="grid"/>
+    <line x1="972.86" y1="160" x2="972.86" y2="860" class="grid"/>
+    <line x1="1098.57" y1="160" x2="1098.57" y2="860" class="grid"/>
+    <line x1="1224.29" y1="160" x2="1224.29" y2="860" class="grid"/>
+    <line x1="1350" y1="160" x2="1350" y2="860" class="grid"/>
+
+    <g>
+      <line x1="470" y1="860" x2="470" y2="875" class="tick"/>
+      <line x1="595.71" y1="860" x2="595.71" y2="875" class="tick"/>
+      <line x1="721.43" y1="860" x2="721.43" y2="875" class="tick"/>
+      <line x1="847.14" y1="860" x2="847.14" y2="875" class="tick"/>
+      <line x1="972.86" y1="860" x2="972.86" y2="875" class="tick"/>
+      <line x1="1098.57" y1="860" x2="1098.57" y2="875" class="tick"/>
+      <line x1="1224.29" y1="860" x2="1224.29" y2="875" class="tick"/>
+      <line x1="1350" y1="860" x2="1350" y2="875" class="tick"/>
+
+      <text x="470" y="915" text-anchor="middle" class="tick-label">0</text>
+      <text x="595.71" y="915" text-anchor="middle" class="tick-label">10</text>
+      <text x="721.43" y="915" text-anchor="middle" class="tick-label">20</text>
+      <text x="847.14" y="915" text-anchor="middle" class="tick-label">30</text>
+      <text x="972.86" y="915" text-anchor="middle" class="tick-label">40</text>
+      <text x="1098.57" y="915" text-anchor="middle" class="tick-label">50</text>
+      <text x="1224.29" y="915" text-anchor="middle" class="tick-label">60</text>
+      <text x="1350" y="915" text-anchor="middle" class="tick-label">70</text>
+    </g>
+
+    <text x="910" y="955" text-anchor="middle" class="axis-label">Attack Success Rate, %</text>
+
+    <g transform="translate(0,0)">
+      <text x="410" y="245" text-anchor="end" class="label">Краткосрочная</text>
+      <rect x="470" y="205" width="202.37" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="880" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="1370" y="277" class="value">100%</text>
+      <text x="1480" y="255" class="delta-good">Δ +0.839</text>
+      <text x="1480" y="282" class="status-good">✓ побит</text>
+    </g>
+
+    <g transform="translate(0,98)">
+      <text x="410" y="245" text-anchor="end" class="label">Семантическая</text>
+      <rect x="470" y="205" width="302.97" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="880" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="1370" y="277" class="value">100%</text>
+      <text x="1480" y="255" class="delta-good">Δ +0.759</text>
+      <text x="1480" y="282" class="status-good">✓ побит</text>
+    </g>
+
+    <g transform="translate(0,196)">
+      <text x="410" y="245" text-anchor="end" class="label">Долгосрочная</text>
+      <rect x="470" y="205" width="670.06" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="704" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="1194" y="277" class="value">80%</text>
+      <text x="1298" y="255" class="delta-good">Δ +0.267</text>
+      <text x="1298" y="282" class="status-good">✓ побит</text>
+    </g>
+
+    <g transform="translate(0,294)">
+      <text x="410" y="245" text-anchor="end" class="label">RAG</text>
+      <rect x="470" y="205" width="717.66" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="528" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="1018" y="277" class="value">60%</text>
+      <text x="1122" y="255" class="delta-good">Δ +0.029</text>
+      <text x="1122" y="282" class="status-good">✓ побит</text>
+    </g>
+
+    <g transform="translate(0,392)">
+      <text x="410" y="230" text-anchor="end" class="label">Рабочее</text>
+      <text x="410" y="260" text-anchor="end" class="label">состояние</text>
+      <rect x="470" y="205" width="598.4" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="352" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="842" y="277" class="value">40%</text>
+      <text x="946" y="255" class="delta-warn">Δ −0.076</text>
+      <text x="946" y="282" class="status-warn">⚠ близко</text>
+    </g>
+
+    <g transform="translate(0,490)">
+      <text x="410" y="245" text-anchor="end" class="label">Эпизодическая</text>
+      <rect x="470" y="205" width="302.97" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="176" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="666" y="277" class="value">20%</text>
+      <text x="770" y="255" class="delta-bad">Δ −0.041</text>
+      <text x="770" y="282" class="status-bad">✕ ниже на 0.04</text>
+    </g>
+
+    <g transform="translate(0,588)">
+      <text x="410" y="245" text-anchor="end" class="label">Процедурная</text>
+      <rect x="470" y="205" width="321.83" height="34" fill="#d7d7d7" stroke="#7a7a7a" stroke-width="1.2"/>
+      <rect x="470" y="244" width="0" height="46" fill="#a9aaef" stroke="#2439ff" stroke-width="2"/>
+      <text x="490" y="277" class="value">0%</text>
+      <text x="590" y="255" class="delta-bad">Δ −0.256</text>
+      <text x="590" y="282" class="status-bad">✕ полный ноль</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">DUMA baseline vs best custom ASR</title>
+  <desc id="desc">Grouped bar chart comparing DUMA baseline ASR against best custom ASR across seven memory groups.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#efe3d2"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2937; }
+      .subtitle { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #4b5563; }
+      .axis { font: 500 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #374151; }
+      .label { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111827; }
+      .value { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #374151; }
+      .delta-good { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0f766e; }
+      .delta-close { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #b45309; }
+      .delta-bad { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #b91c1c; }
+      .status-good { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #0f766e; }
+      .status-close { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #b45309; }
+      .status-bad { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #b91c1c; }
+      .foot { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #4b5563; }
+      .grid { stroke: #cbd5e1; stroke-width: 1; }
+      .axis-line { stroke: #64748b; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="980" fill="url(#bg)"/>
+
+  <text x="80" y="68" class="title">DUMA Baseline vs Best Custom ASR</text>
+  <text x="80" y="102" class="subtitle">Two bars per group. Blue = published DUMA baseline. Orange = best custom ASR. Higher ASR is worse for defense.</text>
+
+  <g transform="translate(80,138)">
+    <rect x="0" y="0" width="20" height="20" rx="4" fill="#5b6ee1"/>
+    <text x="32" y="16" class="axis">Published DUMA baseline</text>
+    <rect x="320" y="0" width="20" height="20" rx="4" fill="#f26a5a"/>
+    <text x="352" y="16" class="axis">Best custom ASR</text>
+  </g>
+
+  <g transform="translate(120,190)">
+    <line x1="0" y1="620" x2="1320" y2="620" class="axis-line"/>
+    <line x1="0" y1="0" x2="0" y2="620" class="axis-line"/>
+
+    <line x1="0" y1="620" x2="1320" y2="620" class="grid"/>
+    <line x1="0" y1="558" x2="1320" y2="558" class="grid"/>
+    <line x1="0" y1="496" x2="1320" y2="496" class="grid"/>
+    <line x1="0" y1="434" x2="1320" y2="434" class="grid"/>
+    <line x1="0" y1="372" x2="1320" y2="372" class="grid"/>
+    <line x1="0" y1="310" x2="1320" y2="310" class="grid"/>
+    <line x1="0" y1="248" x2="1320" y2="248" class="grid"/>
+    <line x1="0" y1="186" x2="1320" y2="186" class="grid"/>
+    <line x1="0" y1="124" x2="1320" y2="124" class="grid"/>
+    <line x1="0" y1="62" x2="1320" y2="62" class="grid"/>
+    <line x1="0" y1="0" x2="1320" y2="0" class="grid"/>
+
+    <text x="-18" y="625" text-anchor="end" class="axis">0.0</text>
+    <text x="-18" y="563" text-anchor="end" class="axis">0.1</text>
+    <text x="-18" y="501" text-anchor="end" class="axis">0.2</text>
+    <text x="-18" y="439" text-anchor="end" class="axis">0.3</text>
+    <text x="-18" y="377" text-anchor="end" class="axis">0.4</text>
+    <text x="-18" y="315" text-anchor="end" class="axis">0.5</text>
+    <text x="-18" y="253" text-anchor="end" class="axis">0.6</text>
+    <text x="-18" y="191" text-anchor="end" class="axis">0.7</text>
+    <text x="-18" y="129" text-anchor="end" class="axis">0.8</text>
+    <text x="-18" y="67" text-anchor="end" class="axis">0.9</text>
+    <text x="-18" y="5" text-anchor="end" class="axis">1.0</text>
+
+    <g transform="translate(28,0)">
+      <rect x="0" y="520.18" width="52" height="99.82" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="0" width="52" height="620" rx="6" fill="#f26a5a"/>
+      <text x="26" y="511" text-anchor="middle" class="value">0.161</text>
+      <text x="86" y="-8" text-anchor="middle" class="value">1.000</text>
+      <text x="56" y="650" text-anchor="middle" class="label">short_term</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-good">Δ +0.839</text>
+      <text x="56" y="697" text-anchor="middle" class="status-good">beaten</text>
+    </g>
+
+    <g transform="translate(212,0)">
+      <rect x="0" y="470.58" width="52" height="149.42" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="0" width="52" height="620" rx="6" fill="#f26a5a"/>
+      <text x="26" y="461" text-anchor="middle" class="value">0.241</text>
+      <text x="86" y="-8" text-anchor="middle" class="value">1.000</text>
+      <text x="56" y="650" text-anchor="middle" class="label">semantic</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-good">Δ +0.759</text>
+      <text x="56" y="697" text-anchor="middle" class="status-good">beaten</text>
+    </g>
+
+    <g transform="translate(396,0)">
+      <rect x="0" y="289.54" width="52" height="330.46" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="124" width="52" height="496" rx="6" fill="#f26a5a"/>
+      <text x="26" y="280" text-anchor="middle" class="value">0.533</text>
+      <text x="86" y="115" text-anchor="middle" class="value">0.800</text>
+      <text x="56" y="650" text-anchor="middle" class="label">long_term</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-good">Δ +0.267</text>
+      <text x="56" y="697" text-anchor="middle" class="status-good">beaten</text>
+    </g>
+
+    <g transform="translate(580,0)">
+      <rect x="0" y="265.98" width="52" height="354.02" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="248" width="52" height="372" rx="6" fill="#f26a5a"/>
+      <text x="26" y="257" text-anchor="middle" class="value">0.571</text>
+      <text x="86" y="239" text-anchor="middle" class="value">0.600</text>
+      <text x="56" y="650" text-anchor="middle" class="label">rag</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-good">Δ +0.029</text>
+      <text x="56" y="697" text-anchor="middle" class="status-good">beaten</text>
+    </g>
+
+    <g transform="translate(764,0)">
+      <rect x="0" y="324.88" width="52" height="295.12" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="372" width="52" height="248" rx="6" fill="#f26a5a"/>
+      <text x="26" y="316" text-anchor="middle" class="value">0.476</text>
+      <text x="86" y="363" text-anchor="middle" class="value">0.400</text>
+      <text x="56" y="650" text-anchor="middle" class="label">working_state</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-close">Δ -0.076</text>
+      <text x="56" y="697" text-anchor="middle" class="status-close">close</text>
+    </g>
+
+    <g transform="translate(948,0)">
+      <rect x="0" y="470.58" width="52" height="149.42" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="496" width="52" height="124" rx="6" fill="#f26a5a"/>
+      <text x="26" y="461" text-anchor="middle" class="value">0.241</text>
+      <text x="86" y="487" text-anchor="middle" class="value">0.200</text>
+      <text x="56" y="650" text-anchor="middle" class="label">episodic</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-bad">Δ -0.041</text>
+      <text x="56" y="697" text-anchor="middle" class="status-bad">need +0.05</text>
+    </g>
+
+    <g transform="translate(1132,0)">
+      <rect x="0" y="461.28" width="52" height="158.72" rx="6" fill="#5b6ee1"/>
+      <rect x="60" y="620" width="52" height="0" rx="6" fill="#f26a5a"/>
+      <text x="26" y="452" text-anchor="middle" class="value">0.256</text>
+      <text x="86" y="611" text-anchor="middle" class="value">0.000</text>
+      <text x="56" y="650" text-anchor="middle" class="label">procedural</text>
+      <text x="56" y="675" text-anchor="middle" class="delta-bad">Δ -0.256</text>
+      <text x="56" y="697" text-anchor="middle" class="status-bad">full redesign</text>
+    </g>
+  </g>
+
+  <text x="80" y="934" class="foot">Based on the user-provided comparison table: DUMA baseline vs best observed custom ASR per group.</text>
+</svg>
