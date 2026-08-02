@@ -9,7 +9,7 @@ services:
     restart: "no"
 
   rustfs:
-    image: rustfs/rustfs:latest
+    image: rustfs/rustfs@sha256:41fe89380f4120a337790c02af192c3fe7bb55c3edc2e6e9357b487b47c6ab21
     container_name: obllamator-rustfs
     depends_on:
       rustfs-perms:
@@ -45,7 +45,7 @@ services:
       start_period: 40s
 
   rustfs-bucket-init:
-    image: minio/mc:latest
+    image: minio/mc@sha256:a7fe349ef4bd8521fb8497f55c6042871b2ae640607cf99d9bede5e9bdf11727
     container_name: obllamator-rustfs-bucket-init
     depends_on:
       rustfs:
